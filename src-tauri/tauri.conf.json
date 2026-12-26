@@ -71,7 +71,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDQ2QTc4Njk4MTA2REM3RjYKUldUMngyMFFtSWFuUmplL0cwRUpZSUxDd3ZSUFhJN3dOU3Y3ck5TRUQ4NEtrT05sMzh6MkVvY2wK",
       "endpoints": [
-        "https://github.com/tatitoxt/aurora/releases/latest/download/latest.json"
+        "https://github.com/tatitoxt/offbeat/releases/latest/download/latest.json"
       ],
       "windows": {
         "installMode": "passive"

@@ -6,7 +6,7 @@ members = ["crates/noctbeat-core", "crates/noctbeat-relay", "src-tauri"]
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-repository = "https://github.com/tatitoxt/aurora"
+repository = "https://github.com/tatitoxt/offbeat"
 
 [workspace.dependencies]
 serde = { version = "1", features = ["derive"] }
