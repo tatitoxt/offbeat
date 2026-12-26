@@ -104,7 +104,7 @@ const conf = {
     updater: {
       pubkey: prevUpdater?.pubkey ?? brand.updaterPubkey ?? "",
       endpoints: [
-        "https://github.com/tatitoxt/aurora/releases/latest/download/latest.json",
+        "https://github.com/tatitoxt/offbeat/releases/latest/download/latest.json",
       ],
       windows: { installMode: "passive" },
     },

@@ -39,9 +39,9 @@ test.describe("Noctbeat landing", () => {
     expect(new URL(page.url()).hash).toBe("");
     await page.locator("#buy-link").click();
     expect(new URL(page.url()).hash).toBe("");
-    await expect(page.locator("#hero-download")).toHaveAttribute("href", "https://github.com/tatitoxt/aurora/releases");
-    await expect(page.locator("#nav-download")).toHaveAttribute("href", "https://github.com/tatitoxt/aurora/releases");
-    await expect(page.locator("#closing-download")).toHaveAttribute("href", "https://github.com/tatitoxt/aurora/releases");
+    await expect(page.locator("#hero-download")).toHaveAttribute("href", "https://github.com/tatitoxt/offbeat/releases");
+    await expect(page.locator("#nav-download")).toHaveAttribute("href", "https://github.com/tatitoxt/offbeat/releases");
+    await expect(page.locator("#closing-download")).toHaveAttribute("href", "https://github.com/tatitoxt/offbeat/releases");
     await expect(page.locator("#pricing")).toContainText("checkout will appear here when sales open");
     await expect(page.locator("#download")).toContainText("first release is ready");
     await page.locator("#lang-toggle").click();

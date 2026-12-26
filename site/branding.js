@@ -10,11 +10,11 @@ window.BRANDING = {
   "version": "0.1.0",
   "author": "Fausto Pastura",
   "homepage": "https://noctbeat.app",
-  "repository": "https://github.com/tatitoxt/aurora",
+  "repository": "https://github.com/tatitoxt/offbeat",
   "checkoutUrl": "https://noctbeat.lemonsqueezy.com/checkout/buy/REPLACE_WITH_PRODUCT_ID",
   "licenseVendor": "lemonsqueezy",
   "licenseProductId": 0,
   "copyright": "Copyright (c) 2026 Fausto Pastura",
   "discordClientId": "",
-  "downloadBase": "https://github.com/tatitoxt/aurora/releases/latest/download"
+  "downloadBase": "https://github.com/tatitoxt/offbeat/releases/latest/download"
 };

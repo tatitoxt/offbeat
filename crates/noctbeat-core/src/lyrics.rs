@@ -557,7 +557,7 @@ mod tests {
     fn lrclib_user_agent_identifies_client() {
         let ua = lrclib_user_agent();
         assert!(ua.starts_with("Noctbeat v"));
-        assert!(ua.contains("https://github.com/tatitoxt/aurora"));
+        assert!(ua.contains("https://github.com/tatitoxt/offbeat"));
     }
 
     #[test]
